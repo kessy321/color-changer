@@ -1,0 +1,33 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+
+.container {
+margin-top: 100px;
+}
+
+
+
+#color-box {
+    background-color: aqua;
+    width: 200px;
+    height: 200px;
+    margin: 20px auto;
+}
+
+
+#change-color-btn{
+    padding:10px 20px;
+    font-size: 16px;
+    border: none;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+
+#change-color-btn:hover{
+    background-color: gray;
+}
